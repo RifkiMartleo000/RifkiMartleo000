@@ -11,6 +11,7 @@
 ---
 
 ### Achievements
+- **🥈2nd Place** - Infographic Competition (IC) | Poisson STIS 2026
 - **Top 4** - Infographic Competition | Campus Data Week Unair 2026
 - **🥉3rd Place** - University Infographic Competition (UIC) | Rasio 10.0 Unpad 2026
 - **🏅1st Place** - Statistics Infographic Competition (SIC) | Matematika Fair Unimed 2026
